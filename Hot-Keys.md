@@ -1,0 +1,21 @@
+- 标题界面 / Title Page：
+  - `ctrl + N` 新建文档 / Create new MD doc
+  - `ctrl + O` 打开文档 / Open exist MD doc
+  - `ctrl + H` 打开帮助界面 / Open help page
+- 编辑界面 / Edit Page：
+  - `ctrl + N` 新建文档 / Create new MD doc
+  - `ctrl + O` 打开文档 / Open exist MD doc
+  - `ctrl + S` 保存文档 / Save current MD doc
+  - `ctrl + Q` 关闭文档 / Close current MD doc
+  - `ctrl + R` 回到标题界面 / Return to title page
+  - `ctrl + P` 打开/关闭仅显示预览 / Switch on or off preview only mode
+  - `ctrl + E` 打开/关闭仅显示编辑器 / Switch on or off editor only mode
+  - `ctrl + alt + H` 打开帮助界面 / Open help page
+  - `ctrl + alt + S` 另存文档为新 Markdown 文件 / Save as a new MD file
+  - `alt + F` 打开文件菜单 / Open file menu
+  - `alt + E` 打开编辑器菜单 / Open editor menu
+  - `alt + L` 打开外观设置菜单 / Open look menu
+  - `alt + H` 打开帮助菜单 / Open help menu
+- 帮助界面 / Help Page：
+  - `ctrl + alt + C` 复制帮助页面的链接 / Copy link to this page
+  - `ctrl + alt + E` 使用默认浏览器打开页面 / Open with default browser
